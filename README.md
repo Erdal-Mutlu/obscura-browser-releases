@@ -1,0 +1,40 @@
+# Obscura Browser
+
+SwiftUI ve WebKit ile geliştirilen macOS tarayıcısı. Bir sekmeyi Codex ile paylaşabilir, kontrolü geri alabilir ve aynı sayfada çalışmaya devam edebilirsin. Paylaşım ilk kurulumda kapalıdır.
+
+**[Son kararlı sürümü indir](https://github.com/Erdal-Mutlu/obscura-browser-releases/releases/latest)** · Apple Silicon · macOS 14 veya üzeri
+
+## İlk kurulum
+
+1. Sürümün **Assets** bölümünden `Obscura-Browser-macOS-arm64.zip` ile aynı adlı `.zip.sig` dosyasını indir. GitHub’ın oluşturduğu kaynak arşivleri yalnızca bu dağıtım deposunun belgelerini içerir.
+2. ZIP’i açmadan önce aşağıdaki adımlarla imzayı doğrula. Mevcut kurulumun varsa tarayıcıdaki **Güncelle** düğmesini kullan.
+3. ZIP’ten çıkan `Obscura Browser.app` dosyasını kendi kullanıcı klasöründeki `~/Applications/` dizinine taşı. Güncelleyici bu konumu kullanır.
+
+Paketin Ed25519 imzası projeye aittir. Uygulama yerel macOS imzası taşır. Apple Developer ID imzası ve Apple noter onayı bulunmadığından macOS açılışı engelleyebilir. [Apple’ın uygulama güvenliği kılavuzu](https://support.apple.com/tr-tr/102445)
+
+## İmzayı doğrulama
+
+Güvendiğin bir kopyadaki [UpdateKey.pub](UpdateKey.pub) dosyasını indirdiğin ZIP ve imza ile aynı dizine yerleştir. Mevcut uygulamada anahtar `Contents/Resources/UpdateKey.pub` konumundadır. Terminal’de o dizinde çalıştır. Swift için Xcode Command Line Tools gerekir.
+
+```sh
+swift - <<'SWIFT'
+import CryptoKit
+import Foundation
+func read(_ name: String) throws -> Data {
+    try Data(contentsOf: URL(fileURLWithPath: name))
+}
+let name = "Obscura-Browser-macOS-arm64.zip"
+let text = try String(contentsOfFile: "UpdateKey.pub", encoding: .utf8)
+guard let bytes = Data(base64Encoded: text.trimmingCharacters(in: .whitespacesAndNewlines)),
+      let key = try? Curve25519.Signing.PublicKey(rawRepresentation: bytes),
+      try key.isValidSignature(read(name + ".sig"), for: read(name))
+else { print("İmza doğrulanamadı. Kurulumu durdur."); exit(1) }
+print("İmza doğrulandı.")
+SWIFT
+```
+
+## Güncellemeler
+
+2.3.0 ve üzeri açılışta ve yaklaşık 15 dakikada bir bu deponun son kararlı sürümünü sorgular. GitHub hesabı gerekmez. Paket ve imza doğrulandıktan sonra normal pencerede adres çubuğunun sağında **Güncelle** görünür. Elle kontrol için **Obscura Browser → Güncellemeleri denetle** seçeneğini kullan.
+
+Normal çıkışta otomatik kurulum varsayılan olarak açıktır. Uygulama menüsünden kapatabilirsin. Bu seçim yeni sürüm denetimlerini etkilemez.
