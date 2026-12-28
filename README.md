@@ -41,9 +41,11 @@ Normal çıkışta otomatik kurulum varsayılan olarak açıktır. Uygulama men�
 
 ### Güncellemelerde oturumu koruma
 
-3.0.1’den itibaren uygulama menüsünde veya güncelleme onayında **Güncellemelerde oturumu koru** seçeneğini açabilirsin. Varsayılan olarak kapalıdır. 3.0.0 bu kaydı oluşturamadığı için özellik 3.0.1 kurulduktan sonraki güncellemelerde çalışır.
+3.0.3’ten itibaren **Güncellemelerde oturumu koru** seçeneği, kayıtlı bir tercihin yoksa varsayılan olarak açıktır. Daha önce kapalı olarak kaydettiysen kapalı kalır. Uygulama menüsünden veya güncelleme onay penceresinden değiştirebilirsin.
 
-Doğrulanmış bir güncelleme kurulurken Obscura mevcut oturum çerezlerini bu Mac’in Anahtar Zinciri’nde şifreli saklar. Kayıt hedef sürümün ilk açılışında, 10 dakika içinde bir kez kullanılabilir. Normal çıkışta geçici çerezler sona erer. Gizli pencereler, silinmiş çerezler, `sessionStorage` ve form içerikleri taşınmaz. macOS tekrar izin isteyebilir. Siteler oturumu kendi kurallarına göre sonlandırabilir.
+**3.0.1 veya 3.0.2’den geçerken** oturumlarını korumak istiyorsan güncellemeden önce bu seçeneği işaretle. Kaydı kapanan sürüm oluşturur. 3.0.0 ve daha eski sürümler bu özelliği desteklemez.
+
+Bu seçenek açıkken Obscura, doğrulanmış bir güncelleme kurulduğunda mevcut oturum çerezlerini bu Mac’in Anahtar Zinciri’nde şifreli saklar. Kayıt hedef sürümün ilk açılışında, 10 dakika içinde bir kez kullanılabilir. Güncelleme olmadan çıkarsan geçici çerezler sona erer. Gizli pencereler, silinmiş çerezler, `sessionStorage` ve form içerikleri taşınmaz. macOS tekrar izin isteyebilir. Siteler oturumu kendi kurallarına göre sonlandırabilir.
 
 ### Özel başlıklı siteler ve SSO
 
