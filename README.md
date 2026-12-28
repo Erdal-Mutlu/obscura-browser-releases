@@ -38,3 +38,15 @@ SWIFT
 Obscura 3.0, açılışta ve ardından yaklaşık saatte bir bu deponun son kararlı sürümünü sorgular. 2.3 ve 2.4 serilerinde aralık yaklaşık 15 dakikadır. GitHub hesabı gerekmez. Paket ve imza doğrulandıktan sonra normal pencerede adres çubuğunun sağında **Güncelle** görünür. Elle kontrol için **Obscura Browser → Güncellemeleri denetle** seçeneğini kullan.
 
 Normal çıkışta otomatik kurulum varsayılan olarak açıktır. Uygulama menüsünden kapatabilirsin. Bu seçim yeni sürüm denetimlerini etkilemez.
+
+### Güncellemelerde oturumu koruma
+
+3.0.1’den itibaren uygulama menüsünde veya güncelleme onayında **Güncellemelerde oturumu koru** seçeneğini açabilirsin. Varsayılan olarak kapalıdır. 3.0.0 bu kaydı oluşturamadığı için özellik 3.0.1 kurulduktan sonraki güncellemelerde çalışır.
+
+Doğrulanmış bir güncelleme kurulurken Obscura mevcut oturum çerezlerini bu Mac’in Anahtar Zinciri’nde şifreli saklar. Kayıt hedef sürümün ilk açılışında, 10 dakika içinde bir kez kullanılabilir. Normal çıkışta geçici çerezler sona erer. Gizli pencereler, silinmiş çerezler, `sessionStorage` ve form içerikleri taşınmaz. macOS tekrar izin isteyebilir. Siteler oturumu kendi kurallarına göre sonlandırabilir.
+
+### Özel başlıklı siteler ve SSO
+
+Kişisel profilde özel başlık kullanan her alan adının ayrı bir çerez deposu vardır. Sunucunun kalıcı çerezleri Anahtar Zinciri’nde saklanır. Başlık eklemek, değiştirmek veya silmek o sitenin çerezlerini temizler. **Site başlıkları** bölümünde bir kayıt seçerek yalnızca çerezleri de temizleyebilirsin.
+
+Başlıklı site seni başka bir HTTPS giriş sayfasına yönlendirirse önce alan adını kontrol et. **Girişe devam et** ile açılan sekme Kişisel profildeki mevcut sağlayıcı oturumunu kullanabilir. Kaynak sitenin başlıkları ve çerezleri sağlayıcıya gönderilmez. Tek sağlayıcı ve özgün siteye GET ile dönüş desteklenir. POST ile dönen veya birden çok sağlayıcı kullanan girişler tamamlanamayabilir.
