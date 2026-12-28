@@ -35,6 +35,6 @@ SWIFT
 
 ## Güncellemeler
 
-2.3.0 ve üzeri açılışta ve yaklaşık 15 dakikada bir bu deponun son kararlı sürümünü sorgular. GitHub hesabı gerekmez. Paket ve imza doğrulandıktan sonra normal pencerede adres çubuğunun sağında **Güncelle** görünür. Elle kontrol için **Obscura Browser → Güncellemeleri denetle** seçeneğini kullan.
+Obscura 3.0, açılışta ve ardından yaklaşık saatte bir bu deponun son kararlı sürümünü sorgular. 2.3 ve 2.4 serilerinde aralık yaklaşık 15 dakikadır. GitHub hesabı gerekmez. Paket ve imza doğrulandıktan sonra normal pencerede adres çubuğunun sağında **Güncelle** görünür. Elle kontrol için **Obscura Browser → Güncellemeleri denetle** seçeneğini kullan.
 
 Normal çıkışta otomatik kurulum varsayılan olarak açıktır. Uygulama menüsünden kapatabilirsin. Bu seçim yeni sürüm denetimlerini etkilemez.
