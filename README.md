@@ -33,11 +33,17 @@ print("İmza doğrulandı.")
 SWIFT
 ```
 
+## Ayarlar ve gezinme
+
+**… → Ayarlar** ile ayrı pencereyi açabilirsin. Favoriler, Geçmiş ve İndirilenler de bu pencerede açılır. **Geri** ve **İleri** ile önceki bölümlere ve klasörlere dönebilirsin. Bu pencere öndeyken **Kapat** veya **⌘W** onu kapatır. Tarayıcındaki açık sekme yerinde kalır.
+
+Google Görseller’de önizleme algılandığında **Önizlemeyi kapat** düğmesi görünür. **Geri** ve **Esc** de arama sonuçlarına döner. Algılama Google’ın sayfa düzenine bağlıdır.
+
 ## Güncellemeler
 
 Obscura 3.0, açılışta ve ardından yaklaşık saatte bir bu deponun son kararlı sürümünü sorgular. 2.3 ve 2.4 serilerinde aralık yaklaşık 15 dakikadır. GitHub hesabı gerekmez. Paket ve imza doğrulandıktan sonra normal pencerede adres çubuğunun sağında **Güncelle** görünür. Elle kontrol için **Obscura Browser → Güncellemeleri denetle** seçeneğini kullan.
 
-Normal çıkışta otomatik kurulum varsayılan olarak açıktır. Uygulama menüsünden kapatabilirsin. Bu seçim yeni sürüm denetimlerini etkilemez.
+Normal çıkışta otomatik kurulum varsayılan olarak açıktır. Uygulama menüsünden veya Ayarlar’dan kapatabilirsin. Bu seçim yeni sürüm denetimlerini etkilemez. 3.0.4’ten itibaren GitHub API kotası dolduğunda güncelleyici aynı deponun resmî sürüm bağlantısını kullanır. Paket ve imza kontrolleri değişmez.
 
 ### Güncellemelerde oturumu koruma
 
