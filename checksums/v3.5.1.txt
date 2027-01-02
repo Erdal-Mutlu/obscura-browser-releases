@@ -1,0 +1,2 @@
+4db31916b60b097e1fd9b93594c89334d30dceabbcfbd1286b1290f4aed4fcbe  Obscura-Browser-macOS-arm64.zip
+eceac205eee8101858ba9169529233fcd3c9f36937dd8f9ec36c0b6d5c295f59  Obscura-Browser-macOS-arm64.zip.sig
